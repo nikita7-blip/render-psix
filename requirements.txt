@@ -1,0 +1,5 @@
+openai
+aiogram
+apscheduler
+requests
+python-dotenv
